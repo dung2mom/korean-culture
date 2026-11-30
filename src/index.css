@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-cream-canvas: #faf6ed;
+  --color-cream-page: #fffdf8;
+  --color-cream-wash: #f2ecde;
+  --color-sage-mist: #ebf1e5;
+  --color-sage-border: #d7e0ce;
+  --color-sage-muted: #5a6b58;
+  --color-forest-ink: #1f2e22;
+  --color-forest-body: #3f4d41;
+  --color-seaweed-primary: #2d5a42;
+  --color-seaweed-hover: #224633;
+  --color-honey-accent: #9a6523;
+  --color-honey-wash: #f9f0df;
+  --color-honey-border: #e5d1ac;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream-canvas);
+    color: var(--color-forest-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-cream-canvas);
+    background-image: radial-gradient(
+      rgba(45, 90, 66, 0.045) 1px,
+      transparent 0
+    );
+    background-size: 28px 28px;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.storybook-shadow {
+  box-shadow:
+    0 12px 32px -12px rgba(31, 46, 34, 0.1),
+    0 2px 6px -1px rgba(31, 46, 34, 0.05);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

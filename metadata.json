@@ -1,0 +1,6 @@
+{
+  "name": "Seaweed Soup Secrets",
+  "description": "A warm storybook web app teaching exchange students why Koreans eat seaweed soup on birthdays through swipeable story cards, a Myth or Fact quiz, and English expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
